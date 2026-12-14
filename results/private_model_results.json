@@ -1,0 +1,43 @@
+{
+  "dataset": "combined private records",
+  "total_private_participants": 4,
+  "daily_rows_scored": 76,
+  "validation": "Leave-one-participant-out cross-validation; each participant is held out for an entire fold.",
+  "features": [
+    "phone_hours",
+    "social_media_hours",
+    "sleep_hours",
+    "stress_score"
+  ],
+  "target": "productivity_score",
+  "models": {
+    "Linear Regression": {
+      "MAE": 2.0414,
+      "RMSE": 3.0781,
+      "R2": -2.2936,
+      "folds": 4,
+      "rows_scored": 76
+    },
+    "Random Forest": {
+      "MAE": 1.3367,
+      "RMSE": 1.798,
+      "R2": -0.1238,
+      "folds": 4,
+      "rows_scored": 76
+    },
+    "Gradient Boosting": {
+      "MAE": 1.3662,
+      "RMSE": 1.8162,
+      "R2": -0.1467,
+      "folds": 4,
+      "rows_scored": 76
+    }
+  },
+  "limitations": [
+    "This is a small convenience sample of four non-simulated contributors over 19 days.",
+    "Pseudonymous participant IDs are split as groups; daily rows from one person never appear in both sides of a fold.",
+    "The source labels and the distinction between phone-hour summary fields are retained in the dataset audit.",
+    "The model predicts a self-reported productivity score; it does not identify general activities, diagnose stress, or establish causation.",
+    "The simulated contributor is retained in the combined data but excluded from the primary model run."
+  ]
+}

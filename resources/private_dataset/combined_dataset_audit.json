@@ -1,0 +1,59 @@
+{
+  "participants_total": 5,
+  "participants_in_primary_model": 4,
+  "daily_rows_all": 95,
+  "daily_rows_primary_non_simulated": 76,
+  "daily_rows_simulated_excluded_from_primary": 19,
+  "app_rows_all": 1194,
+  "app_rows_non_simulated": 1080,
+  "app_rows_simulated": 114,
+  "dates": [
+    "2026-10-26",
+    "2026-11-13"
+  ],
+  "daily_rows_by_participant": {
+    "P01": 19,
+    "P02": 19,
+    "P03": 19,
+    "P04": 19,
+    "P05": 19
+  },
+  "app_rows_by_participant": {
+    "P01": 353,
+    "P02": 285,
+    "P03": 244,
+    "P04": 198,
+    "P05": 114
+  },
+  "source_label_counts_daily": {
+    "screen_time_app_usage_based_estimate": 38,
+    "self_reported_notes_total_from_built_in_screen_time": 38,
+    "simulated_from_self_reported_average": 19
+  },
+  "source_label_counts_apps": {
+    "built_in_screen_time": 1080,
+    "simulated_from_self_reported_average": 114
+  },
+  "duplicate_daily_keys": 0,
+  "duplicate_app_entries": 0,
+  "ee_daily_duplicate_file_identical": true,
+  "phone_hours_field_policy": "Use Phone Hours when present; for P05 only, use Total Phone Hours. Keep alternate phone-hour fields and source labels for audit.",
+  "social_media_app_rule": [
+    "facebook",
+    "instagram",
+    "snapchat",
+    "tiktok",
+    "twitter",
+    "x"
+  ],
+  "primary_model_note": "P05 is retained in the combined dataset but excluded from primary model evaluation because its files state simulated_from_self_reported_average. User-provided non-simulated rows are analyzed separately.",
+  "primary_mean_metrics": {
+    "phone_hours": 5.6079,
+    "social_media_hours": 3.1857,
+    "sleep_hours": 6.8618,
+    "stress_score": 5.6711,
+    "productivity_score": 6.2105,
+    "app_log_hours": 5.3099
+  },
+  "phone_hours_disagreement_mean_absolute": 0.2961
+}
